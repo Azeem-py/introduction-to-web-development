@@ -1,10 +1,31 @@
+<!-- CSS: CASCADING STYLE SHEETS
+HTML: HYPER TEXT MARKUP LANGUAGE -->
+
+<!-- WAYS OF USING CSS WITH HTML -->
+ <!-- 1. INLINE  -->
+  <!-- 2. EMBEDED  -->
+   <!-- 3. EXTERNAL -->
+
 <!DOCTYPE html>
+
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Loyalty Campaign Platform</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+
+    <!-- EMBEDED CSS -->
+    <style>
+        h5{
+          border: 3px solid red;
+        }
+
+        p{
+          color: green;
+        }
+    </style>
   </head>
 
   <body>
@@ -12,7 +33,9 @@
     <nav>
       <div>
         <img src="/project-1/assets/logo.png" alt="the logo" srcset="" />
-        <h1>LoyaltyHub</h1>
+
+        <!-- INLINE CSS -->
+        <h1 style="color:blue; font-size: 80px; font-weight: 300;">LoyaltyHub</h1>
       </div>
       <div>
         <a href="/project-1/login.html"><button>Business Login</button></a>
@@ -24,6 +47,7 @@
 
     <!-- HERO SECTION -->
     <header>
+      <!-- STYLED WITH EMBEDED CSS -->
       <h5>🚀 Launch Your Loyalty Program Today</h5>
       <h1>Build Customer Loyalty That Drives Growth</h1>
       <p>
@@ -35,6 +59,7 @@
         <button>Start Free Trial</button>
         <button>Learn More</button>
       </div>
+    
     </header>
     <!-- HERO SECTION ENDS -->
 
